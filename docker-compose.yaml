@@ -1,0 +1,7 @@
+version: '3'
+services:
+  spark-env:
+    build: .
+    volumes:
+      - .:/app
+    command: tail -f /dev/null
